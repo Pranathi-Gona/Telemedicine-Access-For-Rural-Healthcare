@@ -1,0 +1,18 @@
+# Node
+node_modules/
+frontend/build/
+frontend/.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Uploads / secrets
+backend/uploads/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
