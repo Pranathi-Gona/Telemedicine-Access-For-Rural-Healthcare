@@ -1,0 +1,83 @@
+
+FAST SYMPTOM DISEASE MODEL
+==========================
+
+Dataset:
+C:\Users\gonap\Projects\telemedicine-nabha\ai_service\datasets\symptom_disease\dataset2_dhivyeshrk\Final_Augmented_dataset_Diseases_and_Symptoms.csv
+
+Rows after duplicate removal:
+36364
+
+Number of diseases:
+30
+
+Number of features:
+140
+
+Training samples:
+29091
+
+Testing samples:
+7273
+
+Training time:
+1.29 seconds
+
+Accuracy:
+0.9318
+
+Accuracy percentage:
+93.18%
+
+Macro F1:
+0.9322
+
+Weighted F1:
+0.9322
+
+Top-3 Accuracy:
+0.9972501031211329
+
+Top-5 Accuracy:
+0.9986250515605665
+
+Classification Report
+=====================
+
+                                precision    recall  f1-score   support
+
+              acute bronchitis       0.95      0.90      0.92       243
+            acute pancreatitis       0.99      0.96      0.98       241
+          arthritis of the hip       1.00      0.96      0.98       242
+                      bursitis       1.00      1.00      1.00       242
+complex regional pain syndrome       0.86      0.95      0.90       244
+ conjunctivitis due to allergy       1.00      1.00      1.00       243
+                      cystitis       1.00      1.00      1.00       244
+                diverticulitis       0.99      0.95      0.97       243
+                        eczema       0.91      0.93      0.92       241
+                   esophagitis       0.98      0.97      0.98       243
+  fungal infection of the hair       0.93      0.90      0.92       242
+   gastrointestinal hemorrhage       0.99      0.99      0.99       243
+                          gout       0.98      0.95      0.97       242
+                  hypoglycemia       1.00      1.00      1.00       243
+    infectious gastroenteritis       0.67      0.70      0.69       243
+             injury to the arm       1.00      0.99      0.99       242
+             injury to the leg       0.97      0.98      0.97       241
+                 liver disease       1.00      0.98      0.99       242
+               marijuana abuse       1.00      1.00      1.00       242
+ noninfectious gastroenteritis       0.66      0.67      0.67       241
+                 nose disorder       0.98      0.96      0.97       244
+     peripheral nerve disorder       0.99      0.96      0.97       243
+                     pneumonia       0.86      0.97      0.91       242
+               spinal stenosis       0.82      0.79      0.80       241
+                   spondylosis       0.80      0.83      0.81       243
+          spontaneous abortion       0.90      0.86      0.88       242
+              sprain or strain       0.96      0.95      0.96       242
+                  strep throat       1.00      0.98      0.99       242
+                  vaginal cyst       0.87      0.88      0.88       243
+                    vulvodynia       0.95      1.00      0.97       244
+
+                      accuracy                           0.93      7273
+                     macro avg       0.93      0.93      0.93      7273
+                  weighted avg       0.93      0.93      0.93      7273
+

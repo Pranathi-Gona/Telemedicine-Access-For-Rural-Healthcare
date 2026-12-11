@@ -1,0 +1,17 @@
+Model: DecisionTreeClassifier
+Accuracy: 0.6920
+
+              precision    recall  f1-score   support
+
+          No       0.83      0.77      0.80     17641
+         Yes       0.30      0.39      0.34      4463
+
+    accuracy                           0.69     22104
+   macro avg       0.57      0.58      0.57     22104
+weighted avg       0.73      0.69      0.71     22104
+
+
+Confusion Matrix:
+        No   Yes
+No   13538  4103
+Yes   2706  1757

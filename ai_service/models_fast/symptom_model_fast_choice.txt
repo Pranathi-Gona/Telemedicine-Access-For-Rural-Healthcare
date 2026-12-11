@@ -1,0 +1,39 @@
+
+FAST MODEL
+==========
+
+Algorithm:
+Random Forest Classifier
+
+Number of trees:
+100
+
+Maximum depth:
+25
+
+Minimum samples per leaf:
+2
+
+Class weighting:
+balanced_subsample
+
+Number of diseases:
+30
+
+Number of features:
+140
+
+Accuracy:
+93.18%
+
+Macro F1:
+0.9322
+
+Weighted F1:
+0.9322
+
+Top-3 Accuracy:
+0.9972501031211329
+
+Top-5 Accuracy:
+0.9986250515605665

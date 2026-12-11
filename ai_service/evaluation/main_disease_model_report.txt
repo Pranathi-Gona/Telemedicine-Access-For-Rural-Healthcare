@@ -1,0 +1,68 @@
+
+MAIN TELEMEDICINE DISEASE MODEL
+================================
+
+Dataset:
+C:\Users\gonap\Projects\telemedicine-nabha\ai_service\datasets\symptom_disease\dataset2_dhivyeshrk\Final_Augmented_dataset_Diseases_and_Symptoms.csv
+
+Requested diseases:
+['common cold', 'influenza', 'pneumonia', 'asthma', 'bronchitis', 'allergy', 'sinusitis', 'migraine', 'gastritis', 'food poisoning', 'diabetes', 'hypertension', 'anemia', 'arthritis', 'dermatitis', 'eczema', 'liver disease', 'thyroid disorder', 'heart disease', 'tuberculosis']
+
+Found diseases:
+['common cold', 'pneumonia', 'asthma', 'allergy', 'migraine', 'gastritis', 'diabetes', 'anemia', 'eczema', 'liver disease', 'tuberculosis']
+
+Missing diseases:
+['influenza', 'bronchitis', 'sinusitis', 'food poisoning', 'hypertension', 'arthritis', 'dermatitis', 'thyroid disorder', 'heart disease']
+
+Rows after filtering:
+6945
+
+Number of classes:
+9
+
+Feature count:
+55
+
+Training samples:
+5556
+
+Testing samples:
+1389
+
+Training time:
+0.41 seconds
+
+Accuracy:
+96.98%
+
+Macro F1:
+0.9732
+
+Weighted F1:
+0.9698
+
+Top-3 Accuracy:
+1.0
+
+Top-5 Accuracy:
+1.0
+
+Classification Report
+=====================
+
+               precision    recall  f1-score   support
+
+      allergy       0.98      0.99      0.99       161
+       anemia       1.00      0.97      0.98        31
+       asthma       0.96      0.93      0.95       163
+  common cold       0.95      0.93      0.94       163
+       eczema       1.00      0.99      0.99       241
+    gastritis       0.99      1.00      1.00       105
+liver disease       1.00      1.00      1.00       242
+     migraine       1.00      0.98      0.99        41
+    pneumonia       0.91      0.94      0.92       242
+
+     accuracy                           0.97      1389
+    macro avg       0.98      0.97      0.97      1389
+ weighted avg       0.97      0.97      0.97      1389
+
